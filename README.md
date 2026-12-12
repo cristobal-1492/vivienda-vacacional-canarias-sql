@@ -17,4 +17,8 @@ Fuente: Instituto Canario de Estadística (ISTAC). Periodo: Enero de 2019 a Octu
 
 ## Herramientas 
 - MySQL 
-- Git y GitHub
+- Git y GitHub 
+
+## Notas y limitaciones 
+- Desconocido excluido: en los datos de octubre de 2026 'Desconocido' solo suma 2 viviendas disponibles, mientras que Canarias tiene 45.555 y el total de islas suma 45.553. Al excluirlo no se pierde nada de ninguna isla.
+- Tasa de vivienda reservada, estancia media y tarifa no se pueden sumar porque son medias o porcentajes. Por eso los valores de las islas se toman directamente del Excel, y no se calculan sumando municipios. 
